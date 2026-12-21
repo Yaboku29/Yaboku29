@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://tenor.com/view/kiana-kaslana-gif-21555324" target="_blank">
-  <img src="https://raw.githubusercontent.com/Yaboku29/Yaboku29/main/assets/kiana.gif" width="100%" alt="Kiana Kaslana GIF" />
+  <img src="https://tenor.com/view/kiana-kaslana-gif-21555324" width="100%" alt="Kiana Kaslana GIF" />
 </a>
 
 <h1 align="center">Hi 👋, I'm Ananda Rizky Setya Nugroho</h1>
@@ -68,6 +68,7 @@ Backend Development • Databases • Software Engineering
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40"/>
+</p>
 
 ---
 
