@@ -73,6 +73,16 @@ Backend Development • Databases • Software Engineering
 
 ## 🚀 Featured Projects
 
+### [📝 LogKP](https://github.com/Yaboku29/LogKP) • [Live Demo](https://log-kp.vercel.app)
+
+Web application for recording and managing Kerja Praktik (internship) activity logs.
+
+Links:
+- **Repository:** [github.com/Yaboku29/LogKP](https://github.com/Yaboku29/LogKP)
+- **Live Deployment:** [log-kp.vercel.app](https://log-kp.vercel.app)
+
+---
+
 ### [🤖 BotWatel](https://github.com/Yaboku29/BotWatel/tree/main) (In Development)
 
 Telegram → WhatsApp Bridge built with Python, Telethon, Node.js, and Baileys.
