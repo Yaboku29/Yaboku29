@@ -1,3 +1,9 @@
+<div align="center">
+
+<a href="https://tenor.com/view/kiana-kaslana-gif-21555324" target="_blank">
+  <img src="https://raw.githubusercontent.com/Yaboku29/Yaboku29/main/assets/kiana.gif" width="100%" alt="Kiana Kaslana GIF" />
+</a>
+
 <h1 align="center">Hi 👋, I'm Ananda Rizky Setya Nugroho</h1>
 
 <h3 align="center">
@@ -7,8 +13,6 @@ Undergraduate Informatics Student at UPN "Veteran" Yogyakarta
 <h4 align="center">
 Backend Development • Databases • Software Engineering
 </h4>
-
-<div align="center">
 
 <a href="https://www.linkedin.com/in/ananda-rizky-setya-nugroho">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"/>
