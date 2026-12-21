@@ -91,11 +91,11 @@ Planned Features:
 - Advanced retry queue management
 - Centralized logging dashboard
 
----
+<!-- ---
 
-## 📈 GitHub Activity
+## 📈 GitHub Activity -->
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yaboku29&theme=dracula" width="100%"/>
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yaboku29&theme=dracula" width="100%"/> -->
 
 ---
 
