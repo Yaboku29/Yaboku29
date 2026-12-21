@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://tenor.com/view/kiana-kaslana-gif-21555324" target="_blank">
-  <img src="https://raw.githubusercontent.com/Yaboku29/Yaboku29/main/assets/kiana.gif" width="100%" alt="Kiana Kaslana GIF" />
+  <img src="https://raw.githubusercontent.com/Yaboku29/Yaboku29/main/assets/kiana.gif" width="80%" alt="Kiana Kaslana GIF" />
 </a>
 
 <h1 align="center">Hi 👋, I'm Ananda Rizky Setya Nugroho</h1>
